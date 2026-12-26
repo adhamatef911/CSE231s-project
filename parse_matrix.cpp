@@ -39,7 +39,7 @@ void parseMatrix(string text, complex<float> m[SIZE][SIZE], int &rows, int &cols
     text = trim(text);
     if (text.length() < 3 || text[0] != '[' || text[text.length() - 1] != ']') printError();
     text = text.substr(1, text.length() - 2) + ";";
-
+//8
     rows = 0;
     cols = 0;
     size_t start = 0;
